@@ -1,0 +1,122 @@
+.events-page {
+  background: #020617;
+}
+
+.events-glow-left {
+  position: absolute;
+  left: -100px;
+  top: 40%;
+  width: 300px;
+  height: 300px;
+  background: rgba(168, 85, 247, 0.15);
+  filter: blur(120px);
+  border-radius: 50%;
+}
+
+.events-glow-right {
+  position: absolute;
+  right: -100px;
+  bottom: 20%;
+  width: 300px;
+  height: 300px;
+  background: rgba(59, 130, 246, 0.15);
+  filter: blur(120px);
+  border-radius: 50%;
+}
+
+.dots-grid {
+  position: absolute;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  opacity: 0.15;
+}
+
+.dots-left {
+  left: 60px;
+  top: 150px;
+}
+
+.dots-right {
+  right: 60px;
+  top: 250px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  background: #60a5fa;
+  border-radius: 50%;
+}
+
+.calendar-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.sparkle {
+  position: absolute;
+  color: #60a5fa;
+  font-size: 24px;
+  animation: sparkle 3s infinite;
+}
+
+.sparkle-1 {
+  top: -20px;
+  left: -40px;
+}
+
+.sparkle-2 {
+  top: 30px;
+  right: -50px;
+}
+
+.sparkle-3 {
+  bottom: -20px;
+  left: 50%;
+}
+
+@keyframes sparkle {
+
+  0% {
+    opacity: 0.3;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.3;
+  }
+}
+
+.ring {
+  position: absolute;
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  border-radius: 9999px;
+}
+
+.ring-1 {
+  width: 220px;
+  height: 220px;
+}
+
+.ring-2 {
+  width: 320px;
+  height: 320px;
+}
