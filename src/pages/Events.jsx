@@ -1,71 +1,95 @@
+import {
+  CalendarDays,
+  Users,
+  Bell,
+  Mail,
+} from "lucide-react";
+
+import {
+  FaInstagram,
+  FaLinkedinIn,
+  FaWhatsapp,
+} from "react-icons/fa";
+
 import "./Events.css";
-import { CalendarDays } from "lucide-react";
 
-export default function Events() {
+export default function Events({ setShowForm }) {
   return (
-    <section className="events-page min-h-screen relative overflow-hidden flex items-center justify-center px-6">
+    <section className="events-page">
+      {/* Background Effects */}
+      <div className="events-bg-circle left"></div>
+      <div className="events-bg-circle right"></div>
 
-      {/* Left Glow */}
-      <div className="events-glow-left"></div>
+      {/* Floating Dots */}
+      <div className="dots dots-left"></div>
+      <div className="dots dots-right"></div>
 
-      {/* Right Glow */}
-      <div className="events-glow-right"></div>
-
-      {/* Left Dots */}
-      <div className="dots-grid dots-left">
-        {[...Array(16)].map((_, i) => (
-          <div key={i} className="dot"></div>
-        ))}
-      </div>
-
-      {/* Right Dots */}
-      <div className="dots-grid dots-right">
-        {[...Array(16)].map((_, i) => (
-          <div key={i} className="dot"></div>
-        ))}
-      </div>
-
-      <div className="text-center relative z-10">
-
-        {/* Orbit Rings */}
-        <div className="relative flex justify-center mb-10">
-
-          <div className="ring ring-1"></div>
-          <div className="ring ring-2"></div>
-
-          {/* Calendar */}
-          <div className="calendar-float">
-            <CalendarDays
-              size={120}
-              className="text-blue-400"
-            />
-          </div>
-
-          {/* Sparkles */}
-          <div className="sparkle sparkle-1">✦</div>
-          <div className="sparkle sparkle-2">✦</div>
-          <div className="sparkle sparkle-3">✦</div>
-
+      <div className="events-container">
+        {/* Icon */}
+        <div className="calendar-wrapper">
+          <CalendarDays size={120} strokeWidth={1.5} />
         </div>
 
-        <h1 className="text-5xl md:text-7xl font-bold text-white">
-          No Upcoming Events
-          <br />
-          Right Now
-        </h1>
+        {/* Heading */}
+        <h1>No Upcoming Events Right Now</h1>
 
-        <p className="text-slate-400 max-w-xl mx-auto mt-6 text-lg">
+        <div className="underline"></div>
+
+        {/* Description */}
+        <p>
           Stay connected with Nestlytics
-          for future workshops,
-          bootcamps and community sessions.
+          <br />
+          for future workshops, bootcamps
+          <br />
+          and community sessions.
         </p>
 
-        <button className="mt-10 px-8 py-4 rounded-xl bg-blue-600 hover:bg-blue-500 transition-all duration-300 hover:scale-105 text-white font-semibold">
+        {/* Button */}
+        <button
+          className="join-btn"
+          onClick={() => setShowForm(true)}
+        >
+          <Users size={20} />
           Join Community
         </button>
 
-      </div>
+        {/* Bottom Card */}
+        <div className="notify-card">
+          <div className="notify-left">
+            <Bell size={38} />
 
+            <div>
+              <h3>Don't Miss Out!</h3>
+
+              <p>
+                Be the first to know about our upcoming events,
+                workshops and exciting opportunities.
+                Join our community now!
+              </p>
+            </div>
+          </div>
+
+          <div className="divider"></div>
+
+          <div className="social-icons">
+            <a href="#">
+             <FaInstagram />
+            </a>
+
+            <a href="#">
+              <FaLinkedinIn />
+            </a>
+
+            <a href="#">
+              <FaWhatsapp />
+            </a>
+
+            <a href="#">
+              <Mail size={22} />
+            </a>
+          </div>
+        </div>
+      </div>
     </section>
   );
 }

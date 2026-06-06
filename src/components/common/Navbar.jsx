@@ -4,7 +4,6 @@ import { HiMenuAlt3, HiX } from "react-icons/hi";
 import { motion, AnimatePresence } from "framer-motion";
 import logo from "../../assets/logo.png";
 
-
 export default function Navbar({ setShowForm }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -16,7 +15,6 @@ export default function Navbar({ setShowForm }) {
       className="fixed top-0 left-0 w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800"
     >
       <div className="container-custom py-4 flex items-center justify-between">
-
         {/* Logo */}
         <div className="flex items-center gap-3">
           <img
@@ -24,8 +22,6 @@ export default function Navbar({ setShowForm }) {
             alt="Nestlytics Logo"
             className="h-8 sm:h-10 w-auto"
           />
-
-
         </div>
 
         {/* Desktop Menu */}
@@ -38,8 +34,8 @@ export default function Navbar({ setShowForm }) {
             About
           </Link>
 
-          <Link to="/roadmaps" className="hover:text-blue-400 transition">
-            Roadmaps
+          <Link to="/modules" className="hover:text-blue-400 transition">
+            Modules
           </Link>
 
           <Link to="/events" className="hover:text-blue-400 transition">
@@ -52,16 +48,14 @@ export default function Navbar({ setShowForm }) {
         </div>
 
         {/* Desktop Button */}
-      <div className="hidden md:flex items-center gap-4">
-
-  <button 
-  onClick={() => setShowForm(true)}
-   className="bg-blue-600 hover:bg-blue-700 px-5 py-2 rounded-lg text-white transition-all duration-300">
-    
-    Join Community
-  </button>
-
-</div>
+        <div className="hidden md:flex items-center gap-4">
+          <button
+            onClick={() => setShowForm(true)}
+            className="bg-blue-600 hover:bg-blue-700 px-5 py-2 rounded-lg text-white transition-all duration-300"
+          >
+            Join Community
+          </button>
+        </div>
 
         {/* Mobile Menu Button */}
         <button
@@ -83,7 +77,6 @@ export default function Navbar({ setShowForm }) {
             className="md:hidden bg-slate-900 border-t border-slate-800 overflow-hidden"
           >
             <div className="flex flex-col p-6 gap-5 text-white">
-
               <Link to="/" onClick={() => setMenuOpen(false)}>
                 Home
               </Link>
@@ -92,8 +85,8 @@ export default function Navbar({ setShowForm }) {
                 About
               </Link>
 
-              <Link to="/roadmaps" onClick={() => setMenuOpen(false)}>
-                Roadmaps
+              <Link to="/modules" onClick={() => setMenuOpen(false)}>
+                Modules
               </Link>
 
               <Link to="/events" onClick={() => setMenuOpen(false)}>
@@ -105,16 +98,15 @@ export default function Navbar({ setShowForm }) {
               </Link>
 
               <div className="flex flex-col gap-4">
-  <button 
-  onClick={() => {
-    setShowForm(true);
-    
-  }}
-   className="bg-blue-600 hover:bg-blue-700 py-3 rounded-lg text-white transition-all duration-300">
-    Join Community
-  </button>
-</div>
-
+                <button
+                  onClick={() => {
+                    setShowForm(true);
+                  }}
+                  className="bg-blue-600 hover:bg-blue-700 py-3 rounded-lg text-white transition-all duration-300"
+                >
+                  Join Community
+                </button>
+              </div>
             </div>
           </motion.div>
         )}
