@@ -5,16 +5,11 @@ import App from "./App";
 import "./index.css";
 import ScrollToTop from "./components/common/ScrollToTop";
 
-import { ThemeProvider } from "./context/ThemeContext";
-
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
     <BrowserRouter>
       <ScrollToTop />
-
-      <ThemeProvider>
-        <App />
-      </ThemeProvider>
+      <App />
     </BrowserRouter>
   </React.StrictMode>
 );

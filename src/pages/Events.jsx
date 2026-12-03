@@ -27,7 +27,7 @@ export default function Events({ setShowForm }) {
       <div className="events-container">
         {/* Icon */}
         <div className="calendar-wrapper">
-          <CalendarDays size={120} strokeWidth={1.5} />
+          <CalendarDays className="w-20 h-20 sm:w-28 sm:h-28 mx-auto" strokeWidth={1.5} />
         </div>
 
         {/* Heading */}
@@ -36,11 +36,8 @@ export default function Events({ setShowForm }) {
         <div className="underline"></div>
 
         {/* Description */}
-        <p>
-          Stay connected with Nestlytics
-          <br />
-          for future workshops, bootcamps
-          <br />
+        <p className="max-w-md mx-auto">
+          Stay connected with Nestlytics for future workshops, bootcamps
           and community sessions.
         </p>
 
@@ -56,10 +53,10 @@ export default function Events({ setShowForm }) {
         {/* Bottom Card */}
         <div className="notify-card">
           <div className="notify-left">
-            <Bell size={38} />
+            <Bell className="shrink-0" size={38} />
 
             <div>
-              <h3>Don't Miss Out!</h3>
+              <h3>Don&apos;t Miss Out!</h3>
 
               <p>
                 Be the first to know about our upcoming events,
@@ -72,19 +69,19 @@ export default function Events({ setShowForm }) {
           <div className="divider"></div>
 
           <div className="social-icons">
-            <a href="#">
+            <a href="#" aria-label="Instagram">
              <FaInstagram />
             </a>
 
-            <a href="#">
+            <a href="#" aria-label="LinkedIn">
               <FaLinkedinIn />
             </a>
 
-            <a href="#">
+            <a href="#" aria-label="WhatsApp">
               <FaWhatsapp />
             </a>
 
-            <a href="#">
+            <a href="#" aria-label="Email">
               <Mail size={22} />
             </a>
           </div>

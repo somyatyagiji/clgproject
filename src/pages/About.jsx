@@ -43,16 +43,16 @@ export default function About() {
   ];
 
   return (
-    <div className="bg-slate-950 text-white overflow-hidden">
+    <div className="bg-gradient-to-b from-[#f4eef5] via-white to-[#f4eef5] text-[#27110f] overflow-hidden">
       {/* Hero */}
-      <section className="relative pt-36 pb-24 px-6">
-        <div className="absolute inset-0 bg-gradient-to-r from-blue-600/10 to-purple-600/10 blur-3xl" />
+      <section className="relative pt-28 sm:pt-36 pb-16 sm:pb-24 px-4 sm:px-6">
+        <div className="absolute inset-0 bg-gradient-to-r from-[#ffa185]/20 to-[#9656a1]/15 blur-3xl pointer-events-none" />
 
         <div className="max-w-6xl mx-auto text-center relative z-10">
           <motion.span
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            className="inline-block px-4 py-2 rounded-full border border-blue-500/30 bg-slate-900/50 text-blue-400"
+            className="inline-block px-4 py-2 rounded-full border border-[#9656a1]/25 bg-[#9656a1]/10 text-[#9656a1] font-medium text-xs sm:text-sm shadow-sm"
           >
             Our Story
           </motion.span>
@@ -60,15 +60,15 @@ export default function About() {
           <motion.h1
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
-            className="mt-6 text-5xl md:text-7xl font-bold"
+            className="mt-6 text-3xl sm:text-5xl lg:text-7xl font-extrabold text-[#27110f]"
           >
             About{" "}
-            <span className="bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
+            <span className="gradient-text">
               Nestlytics
             </span>
           </motion.h1>
 
-          <p className="max-w-3xl mx-auto mt-8 text-slate-400 text-lg leading-relaxed">
+          <p className="max-w-3xl mx-auto mt-6 sm:mt-8 text-[#7b7170] text-base sm:text-lg leading-relaxed">
             We are a youth-driven community united by curiosity, helping
             students move from confusion to clarity through structured learning,
             mentorship, projects and collaboration.
@@ -77,28 +77,28 @@ export default function About() {
       </section>
 
       {/* Mission Cards */}
-      <section className="px-6 pb-24">
+      <section className="px-4 sm:px-6 pb-16 sm:pb-24">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-center text-4xl font-bold mb-14">
+          <h2 className="text-center text-3xl sm:text-4xl font-bold text-[#27110f] mb-10 sm:mb-14">
             Mission & Vision
           </h2>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {cards.map((card, index) => (
               <motion.div
                 key={index}
                 whileHover={{ y: -8 }}
-                className="bg-slate-900/50 border border-slate-800 rounded-3xl p-8 backdrop-blur-lg"
+                className="glass-card glow-border rounded-3xl p-6 sm:p-8 transition-all duration-300"
               >
-                <div className="w-14 h-14 flex items-center justify-center rounded-2xl bg-blue-500/10 text-blue-400 mb-5">
+                <div className="w-14 h-14 flex items-center justify-center rounded-2xl bg-[#ff6f61]/10 border border-[#ff6f61]/25 text-[#ff6f61] mb-5">
                   {card.icon}
                 </div>
 
-                <h3 className="text-xl font-semibold mb-4">
+                <h3 className="text-xl font-semibold text-[#27110f] mb-4">
                   {card.title}
                 </h3>
 
-                <p className="text-slate-400 leading-relaxed">
+                <p className="text-[#7b7170] leading-relaxed">
                   {card.text}
                 </p>
               </motion.div>
@@ -108,38 +108,38 @@ export default function About() {
       </section>
 
       {/* Story Section */}
-      <section className="px-6 pb-24">
-        <div className="max-w-6xl mx-auto bg-slate-900/50 border border-slate-800 rounded-3xl p-10 md:p-16">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
+      <section className="px-4 sm:px-6 pb-16 sm:pb-24">
+        <div className="max-w-6xl mx-auto glass-card rounded-3xl p-6 sm:p-10 md:p-16">
+          <div className="grid lg:grid-cols-2 gap-8 sm:gap-12 items-center">
 
             <div>
-              <div className="w-56 h-56 rounded-full bg-gradient-to-r from-blue-500 to-purple-500 flex items-center justify-center text-6xl font-bold mx-auto self-center">
+              <div className="w-52 h-52 sm:w-64 sm:h-64 rounded-full bg-gradient-to-br from-[#ff6f61] via-[#e53170] to-[#9656a1] shadow-xl shadow-[#ff6f61]/25 flex items-center justify-center p-4 mx-auto self-center">
                 <img
                   src="/logo.png"
                   alt="Nestlytics Logo"
-                  className="w-28 h-28 object-contain"
+                  className="w-40 h-40 sm:w-48 sm:h-48 object-contain"
                 />
               </div>
             </div>
 
-            <div>
-              <h2 className="text-4xl font-bold mb-6">
+            <div className="text-center lg:text-left">
+              <h2 className="text-2xl sm:text-4xl font-bold text-[#27110f] mb-5 sm:mb-6">
                 Built By Students,
-                <span className="text-blue-400"> For Students</span>
+                <span className="text-[#ff6f61]"> For Students</span>
               </h2>
 
-              <p className="text-slate-400 mb-5 leading-relaxed">
+              <p className="text-[#7b7170] mb-5 leading-relaxed">
                 Nestlytics was born from a simple observation: students do not
                 need more content, they need clarity.
               </p>
 
-              <p className="text-slate-400 mb-5 leading-relaxed">
+              <p className="text-[#7b7170] mb-5 leading-relaxed">
                 They need guidance on what to learn, in what order, and why it
                 matters. We aim to provide that structure through community,
                 mentorship and practical learning.
               </p>
 
-              <p className="text-slate-400 leading-relaxed">
+              <p className="text-[#7b7170] leading-relaxed">
                 Every initiative at Nestlytics is built around curiosity,
                 collaboration and growth.
               </p>
@@ -150,14 +150,14 @@ export default function About() {
       </section>
 
       {/* Values */}
-      <section className="px-6 pb-24">
+      <section className="px-4 sm:px-6 pb-16 sm:pb-24">
         <div className="max-w-7xl mx-auto">
 
-          <h2 className="text-center text-4xl font-bold mb-14">
+          <h2 className="text-center text-3xl sm:text-4xl font-bold text-[#27110f] mb-10 sm:mb-14">
             Our Core Values
           </h2>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
 
             {[
               "Curiosity",
@@ -167,13 +167,13 @@ export default function About() {
             ].map((item, i) => (
               <div
                 key={i}
-                className="bg-slate-900/50 border border-slate-800 rounded-3xl p-8 text-center"
+                className="glass-card glow-border rounded-3xl p-6 sm:p-8 text-center transition-all duration-300"
               >
-                <h3 className="text-xl font-semibold mb-4 text-blue-400">
+                <h3 className="text-xl font-semibold mb-3 sm:mb-4 text-[#ff6f61]">
                   {item}
                 </h3>
 
-                <p className="text-slate-400">
+                <p className="text-[#7b7170]">
                   Building a community that empowers students to learn,
                   collaborate and grow together.
                 </p>
@@ -182,11 +182,6 @@ export default function About() {
 
           </div>
         </div>
-      </section>
-
-      {/* CTA */}
-      <section className="px-6 pb-15">
-       
       </section>
     </div>
   );

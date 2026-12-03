@@ -15,43 +15,45 @@ function App() {
 
   return (
    
-      <div className="bg-slate-950 min-h-screen">
+      <div className="bg-gradient-to-b from-[#f4eef5] via-white to-[#f4eef5] text-[#27110f] min-h-screen overflow-x-hidden flex flex-col">
 
         <Navbar setShowForm={setShowForm} />
 
-        <Routes>
+        <main className="flex-1">
+          <Routes>
 
-          <Route
-            path="/"
-            element={
-              <Home setShowForm={setShowForm} />
-            }
-          />
+            <Route
+              path="/"
+              element={
+                <Home setShowForm={setShowForm} />
+              }
+            />
 
-          <Route
-            path="/about"
-            element={<About />}
-          />
+            <Route
+              path="/about"
+              element={<About />}
+            />
 
-          <Route
-            path="/modules"
-            element={<Modules />}
-          />
+            <Route
+              path="/modules"
+              element={<Modules />}
+            />
 
-          <Route
-            path="/events"
-            element={ <Events setShowForm={setShowForm} />
-            }
-          />
+            <Route
+              path="/events"
+              element={ <Events setShowForm={setShowForm} />
+              }
+            />
 
-          <Route
-            path="/chapters"
-            element={<Chapters />}
-          />
+            <Route
+              path="/chapters"
+              element={<Chapters />}
+            />
 
-        </Routes>
+          </Routes>
+        </main>
 
-        <Footer />
+        <Footer setShowForm={setShowForm} />
 
         <CommunityForm
           showForm={showForm}

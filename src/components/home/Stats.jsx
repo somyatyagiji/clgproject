@@ -35,11 +35,11 @@ export default function Stats() {
               viewport={{ once: true }}
              className="glass-card glow-border rounded-2xl p-6 sm:p-8 text-center transition-all duration-300 hover:-translate-y-2"
             >
-              <h2 className="text-4xl font-bold text-blue-400">
+              <h2 className="text-4xl sm:text-5xl font-extrabold gradient-text">
                 {stat.number}
               </h2>
 
-              <p className="text-slate-400 mt-3">
+              <p className="text-[#7b7170] font-medium text-base sm:text-lg mt-3">
                 {stat.label}
               </p>
             </motion.div>

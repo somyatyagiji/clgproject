@@ -43,7 +43,7 @@ export default function WhyNestlytics() {
             Why Nestlytics?
           </h2>
 
-          <p className="text-slate-400 mt-4 max-w-2xl mx-auto">
+          <p className="text-[#7b7170] text-base sm:text-lg mt-4 max-w-2xl mx-auto">
             We help students move from confusion to clarity through guidance,
             mentorship, community, and practical learning.
           </p>
@@ -60,15 +60,15 @@ export default function WhyNestlytics() {
               transition={{ delay: index * 0.1 }}
               className="glass-card glow-border rounded-2xl p-6 transition-all duration-300 hover:-translate-y-2"
             >
-              <div className="text-4xl text-blue-400 mb-5">
+              <div className="w-12 h-12 rounded-xl bg-[#ff6f61]/10 border border-[#ff6f61]/25 flex items-center justify-center text-2xl text-[#ff6f61] mb-5">
                 {item.icon}
               </div>
 
-              <h3 className="text-xl font-semibold text-white mb-3">
+              <h3 className="text-xl sm:text-2xl font-bold text-[#27110f] mb-3">
                 {item.title}
               </h3>
 
-              <p className="text-slate-400 leading-relaxed">
+              <p className="text-[#7b7170] text-base leading-relaxed">
                 {item.description}
               </p>
             </motion.div>

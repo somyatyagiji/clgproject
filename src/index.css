@@ -1,49 +1,80 @@
 @import "tailwindcss";
 
+:root {
+  --st-bg: #f4eef5;
+  --st-white: #ffffff;
+  --st-ink: #27110f;
+  --st-muted: #7b7170;
+  --st-coral: #ff6f61;
+  --st-orange: #ff8e3c;
+  --st-peach: #ffa185;
+  --st-pink: #e53170;
+  --st-plum: #9656a1;
+  --st-yellow: #f8ce6a;
+}
+
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  color-scheme: light;
 }
 
 body {
   margin: 0;
   padding: 0;
+  overflow-x: hidden;
+  background-color: #f4eef5;
+  color: #27110f;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
 }
 .container-custom {
   max-width: 1280px;
   margin: 0 auto;
-  padding-left: 1.5rem;
-  padding-right: 1.5rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .container-custom {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
 }
 
 .section-padding {
-  padding-top: 6rem;
-  padding-bottom: 6rem;
+  padding-top: 5.5rem;
+  padding-bottom: 5.5rem;
 }
 
 @media (max-width: 768px) {
   .section-padding {
-    padding-top: 4rem;
-    padding-bottom: 4rem;
+    padding-top: 3.75rem;
+    padding-bottom: 3.75rem;
   }
 }
 .glass-card {
-  background: rgba(15, 23, 42, 0.7);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(148, 163, 184, 0.15);
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(39, 17, 15, 0.09);
+  box-shadow: 0 12px 32px -15px rgba(39, 17, 15, 0.1);
 }
 
 .gradient-text {
   background: linear-gradient(
     90deg,
-    #3b82f6,
-    #8b5cf6
+    #ff6f61,
+    #e53170,
+    #9656a1
   );
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .glow-border:hover {
+  border-color: rgba(255, 111, 97, 0.45);
   box-shadow:
-    0 0 20px rgba(59, 130, 246, 0.25),
-    0 0 40px rgba(139, 92, 246, 0.15);
+    0 18px 38px -14px rgba(255, 111, 97, 0.22),
+    0 8px 20px -10px rgba(150, 86, 161, 0.16);
 }
