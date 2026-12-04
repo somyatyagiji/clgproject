@@ -7,7 +7,7 @@ import ScrollToTop from "./components/common/ScrollToTop";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <ScrollToTop />
       <App />
     </BrowserRouter>

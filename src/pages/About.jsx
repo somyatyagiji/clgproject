@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import logo from "../assets/logo.png";
 import {
   Target,
   Eye,
@@ -115,7 +116,7 @@ export default function About() {
             <div>
               <div className="w-52 h-52 sm:w-64 sm:h-64 rounded-full bg-gradient-to-br from-[#ff6f61] via-[#e53170] to-[#9656a1] shadow-xl shadow-[#ff6f61]/25 flex items-center justify-center p-4 mx-auto self-center">
                 <img
-                  src="/logo.png"
+                  src={logo}
                   alt="Nestlytics Logo"
                   className="w-40 h-40 sm:w-48 sm:h-48 object-contain"
                 />
